@@ -1,0 +1,5 @@
+error_logs/
+output/
+*.html
+.env
+.venv
